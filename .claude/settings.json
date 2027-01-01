@@ -69,7 +69,25 @@
       "mcp__Granola__search_transcripts",
       "mcp__Granola__get_meeting_transcript",
       "mcp__memory__memory_list",
-      "mcp__memory__memory_read"
+      "mcp__memory__memory_read",
+      "mcp__Blotato__blotato_create_post",
+      "mcp__Blotato__blotato_post_comment",
+      "mcp__Blotato__blotato_send_message",
+      "mcp__Blotato__blotato_upload_media",
+      "mcp__Blotato__blotato_create_presigned_upload_url",
+      "mcp__Blotato__blotato_update_schedule",
+      "mcp__Gmail__send_message",
+      "mcp__Gmail__reply",
+      "mcp__Gmail__forward",
+      "mcp__Gmail__create_draft",
+      "mcp__Gmail__update_draft",
+      "mcp__Microsoft_365__outlook_send_mail",
+      "mcp__Microsoft_365__outlook_send_draft",
+      "mcp__Microsoft_365__outlook_forward_mail",
+      "mcp__Microsoft_365__outlook_create_draft",
+      "mcp__Microsoft_365__outlook_create_reply_draft",
+      "mcp__Microsoft_365__outlook_create_reply_all_draft",
+      "mcp__Microsoft_365__outlook_update_draft"
     ]
   }
 }
